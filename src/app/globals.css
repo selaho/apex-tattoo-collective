@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Moody dark defaults; demo pages override via TenantProvider */
+    --charcoal: #121212;
+    --surface: #1e1e1e;
+    --muted-barber: #2a2a2a;
+    --brass: #e11d48;
+    --amber: #f97316;
+    --offwhite: #f3f4f6;
+
+    --background: #121212;
+    --foreground: #f3f4f6;
+    --card: #1e1e1e;
+    --card-foreground: #f3f4f6;
+    --popover: #1e1e1e;
+    --popover-foreground: #f3f4f6;
+    --primary: #e11d48;
+    --primary-foreground: #f3f4f6;
+    --secondary: #2a2a2a;
+    --secondary-foreground: #f3f4f6;
+    --muted: #2a2a2a;
+    --muted-foreground: #9ca3af;
+    --accent: #2a2a2a;
+    --accent-foreground: #f3f4f6;
+    --destructive: #ef4444;
+    --border: rgb(255 255 255 / 12%);
+    --input: rgb(255 255 255 / 15%);
+    --ring: #e11d48;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-charcoal text-offwhite antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 10% -10%, rgb(225 29 72 / 14%), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, rgb(249 115 22 / 8%), transparent);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgb(225 29 72 / 40%);
+    color: #f3f4f6;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .animate-rise {
+    animation: rise 0.7s ease both;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.25s ease both;
+  }
+
+  .animate-slide-up {
+    animation: slide-up 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .animate-scale-in {
+    animation: scale-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

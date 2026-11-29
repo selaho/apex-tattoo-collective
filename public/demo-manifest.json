@@ -1,0 +1,11 @@
+{
+  "vertical": "tattoo",
+  "demos": [
+    {
+      "slug": "apex",
+      "shop_name": "Apex Tattoo Collective",
+      "short_name": "Apex Tattoo",
+      "demo_url": "/demo/apex"
+    }
+  ]
+}
