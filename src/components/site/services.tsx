@@ -13,6 +13,7 @@ const FEATURED = [
     id: "custom-session",
     blurb: "Dedicated chair time with $100 deposit toward final cost.",
   },
+  { id: "helix", blurb: "Cartilage & most piercings — $50 on the board." },
   { id: "flash", blurb: "Wall flash — faster sits, fixed pricing." },
 ] as const;
 

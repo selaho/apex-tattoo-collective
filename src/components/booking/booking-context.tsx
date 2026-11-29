@@ -156,7 +156,11 @@ export function BookingProvider({ children }: { children: ReactNode }) {
         const isConsult =
           opts.service.id === "consult" ||
           opts.service.category === "Consultations";
-        setSessionTypeState(isConsult ? "consultation" : "tattoo");
+        const isPiercing = opts.service.category === "Piercings";
+        // Piercings skip the $100 tattoo deposit; treat like a consult checkout.
+        setSessionTypeState(
+          isConsult || isPiercing ? "consultation" : "tattoo"
+        );
         setSelectedServices([opts.service]);
         setStep(opts.barber ? "project" : "artist");
       } else if (opts?.barber) {

@@ -2,6 +2,12 @@
   "vertical": "tattoo",
   "demos": [
     {
+      "slug": "long-island-ink",
+      "shop_name": "Long Island Ink Tattoos & Piercings",
+      "short_name": "Long Island Ink",
+      "demo_url": "/demo/long-island-ink"
+    },
+    {
       "slug": "apex",
       "shop_name": "Apex Tattoo Collective",
       "short_name": "Apex Tattoo",

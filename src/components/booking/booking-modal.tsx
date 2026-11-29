@@ -120,9 +120,10 @@ export function BookingModal() {
       : booking.selectedBarber?.name ?? "—";
 
   const sessionLabel =
-    booking.sessionType === "consultation"
+    booking.selectedServices[0]?.title ||
+    (booking.sessionType === "consultation"
       ? "Free Consultation"
-      : "Tattoo Session";
+      : "Tattoo Session");
 
   const canContinue =
     (booking.step === "session" && booking.sessionType !== null) ||

@@ -2,6 +2,7 @@ export type ServiceCategory =
   | "Consultations"
   | "Custom Work"
   | "Flash & Cover-ups"
+  | "Piercings"
   | "Add-ons";
 
 export type Service = {
@@ -34,7 +35,13 @@ export type GalleryItem = {
   id: string;
   src: string;
   alt: string;
-  tag: "Blackwork" | "Realism" | "Traditional" | "Neo-Traditional" | "Studio";
+  tag:
+    | "Blackwork"
+    | "Realism"
+    | "Traditional"
+    | "Neo-Traditional"
+    | "Piercing"
+    | "Studio";
   artist?: string;
   priceFrom?: number;
 };
