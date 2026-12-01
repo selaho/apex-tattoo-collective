@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getDemoTenants } from "@/tenants";
+import { GateSignOut } from "@/components/gate-sign-out";
 
 export default function DemoHub() {
   const demos = getDemoTenants();
@@ -14,6 +15,9 @@ export default function DemoHub() {
         }}
       />
       <div className="relative mx-auto flex min-h-svh max-w-5xl flex-col justify-center px-4 py-16 sm:px-6">
+        <div className="mb-6 flex justify-end">
+          <GateSignOut />
+        </div>
         <p className="text-xs uppercase tracking-[0.35em] text-brass">
           COTGI · Tattoo shop outreach demos
         </p>
