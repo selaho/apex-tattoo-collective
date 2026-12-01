@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "COTGI Hair Salon Demos";
+export const alt = "COTGI Tattoo Shop Demos";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -68,7 +68,7 @@ export default function OpenGraphImage() {
                 fontFamily: "sans-serif",
               }}
             >
-              Check. Fix. Grow.
+              Keep your booking app
             </div>
           </div>
         </div>
@@ -83,7 +83,7 @@ export default function OpenGraphImage() {
               maxWidth: 980,
             }}
           >
-            Hair salon demos with separate URLs
+            Official tattoo shop websites
           </div>
           <div
             style={{
@@ -94,7 +94,7 @@ export default function OpenGraphImage() {
               maxWidth: 900,
             }}
           >
-            Carol and Betty's · Buckhead Hair
+            Keep Square / Booksy / theCut · Google homepage
           </div>
         </div>
 

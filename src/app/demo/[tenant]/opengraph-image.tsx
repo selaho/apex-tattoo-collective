@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { TENANTS } from "@/tenants";
 
-export const alt = "Hair salon demo";
+export const alt = "Tattoo shop official website demo";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -17,7 +17,7 @@ export default async function TenantOpenGraphImage({ params }: Props) {
   const accent = tenant?.theme.brass ?? "#e85d04";
   const charcoal = tenant?.theme.charcoal ?? "#121212";
   const name = tenant?.shop.shortName ?? "Shop Demo";
-  const tagline = tenant?.shop.tagline ?? "COTGI Hair Salon Demo";
+  const tagline = tenant?.shop.tagline ?? "COTGI Tattoo Shop Demo";
   const location = tenant?.shop.locationLabel ?? "East Point · 30344";
   const initial = name.trim().charAt(0).toUpperCase() || "C";
 
@@ -126,7 +126,7 @@ export default async function TenantOpenGraphImage({ params }: Props) {
           }}
         >
           <div style={{ display: "flex" }}>
-            Bookable co-brand · powered by COTGI
+            Official website · keep your booking app
           </div>
           <div style={{ display: "flex", color: accent }}>cotgi.com</div>
         </div>
