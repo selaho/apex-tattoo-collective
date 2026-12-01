@@ -162,7 +162,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
           isConsult || isPiercing ? "consultation" : "tattoo"
         );
         setSelectedServices([opts.service]);
-        setStep(opts.barber ? "project" : "artist");
+        setStep("session");
       } else if (opts?.barber) {
         setStep("session");
       }

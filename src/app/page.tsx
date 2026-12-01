@@ -51,7 +51,7 @@ export default function DemoHub() {
             rel="noreferrer"
           >
             COTGI
-          </a> 
+          </a>{" "}
           · Check. Fix. Grow.
         </p>
       </div>

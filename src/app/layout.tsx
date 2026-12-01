@@ -25,9 +25,10 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   keywords: [
     "COTGI",
-    "tattoo shop website",
-    "custom tattoos Atlanta",
-    "tattoo consultation booking",
+    "official tattoo shop website",
+    "Google Maps homepage",
+    "Square Booksy theCut",
+    "tattoo consultation",
     "station rental",
     "piercing studio",
   ],
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: SITE_NAME,
     description:
-      "Apex Tattoo Collective — portfolio-first tattoo demos powered by COTGI.",
+      "Official tattoo shop websites on Google — keep Square / Booksy / theCut. Powered by COTGI.",
     images: [
       {
         url: "/opengraph-image",
@@ -63,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE_NAME,
     description:
-      "Co-branded turnkey tattoo studio demos for COTGI local outreach.",
+      "Official website demos for tattoo shops — aggregator booking, never a second app.",
     images: ["/twitter-image"],
   },
   robots: {

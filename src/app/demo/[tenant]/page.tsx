@@ -57,13 +57,17 @@ export default async function DemoShopPage({ params }: Props) {
 
   return (
     <TenantProvider tenant={tenant}>
-      <div className="border-b border-white/10 bg-black/40 px-4 py-2 text-center text-xs text-white/60">
-        COTGI demo ·{" "}
+      <div className="border-b border-white/10 bg-black/40 px-4 py-2.5 text-center text-xs leading-relaxed text-white/60">
+        <span className="text-white/80">
+          Your shop&apos;s homepage on Google. Keep Booksy / theCut / Square. We
+          build it, we keep it live, you never log in.
+        </span>
+        <span className="mx-2 text-white/30">·</span>
         <a href="/" className="text-brass hover:underline">
           All shops
         </a>
-        {" · "}
-        <span className="text-white/85">{tenant.shop.name}</span>
+        <span className="mx-2 text-white/30">·</span>
+        <span className="text-white/75">{tenant.shop.name}</span>
       </div>
       <SiteShell />
     </TenantProvider>

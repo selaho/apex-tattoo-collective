@@ -4,18 +4,21 @@ import { useEffect, useMemo, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { useBooking } from "@/components/booking/booking-context";
 import { useTenant } from "@/components/tenant/tenant-context";
+import { bookViaLabel } from "@/lib/booking-providers";
 import { cn } from "@/lib/utils";
 
 export function Header() {
-  const { shop, features, partner } = useTenant();
+  const tenant = useTenant();
+  const { shop, features, partner } = tenant;
   const { openBooking } = useBooking();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const primaryCta = bookViaLabel(tenant);
 
   const links = useMemo(() => {
     return [
       { href: "#gallery", label: "Portfolio" },
-      { href: "#services", label: "Sessions" },
+      { href: "#services", label: "Services" },
       { href: "#team", label: "Artists" },
       ...(features.rentals
         ? [{ href: "#rent-a-chair", label: "Stations" }]
@@ -76,7 +79,7 @@ export function Header() {
             onClick={() => openBooking()}
             className="rounded-full bg-brass px-4 py-2 text-sm font-medium text-white transition hover:bg-amber"
           >
-            Book Consultation
+            {primaryCta}
           </button>
         </nav>
 
@@ -120,7 +123,7 @@ export function Header() {
               }}
               className="mt-1 rounded-full bg-brass px-4 py-3 font-medium text-white"
             >
-              Book Consultation
+              {primaryCta}
             </button>
           </div>
         </div>

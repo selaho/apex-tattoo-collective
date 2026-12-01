@@ -3,10 +3,13 @@
 import { CalendarCheck, MapPinned, Phone } from "lucide-react";
 import { useTenant } from "@/components/tenant/tenant-context";
 import { useBooking } from "@/components/booking/booking-context";
+import { resolvePrimaryBookingProvider } from "@/lib/booking-providers";
 
 export function MobileDock() {
-  const { shop } = useTenant();
+  const tenant = useTenant();
+  const { shop } = tenant;
   const { openBooking } = useBooking();
+  const primary = resolvePrimaryBookingProvider(tenant);
 
   return (
     <nav
@@ -20,7 +23,7 @@ export function MobileDock() {
           className="flex flex-col items-center gap-1 rounded-xl bg-brass py-2.5 text-white"
         >
           <CalendarCheck className="size-5" />
-          <span className="text-[11px] font-semibold">Consult</span>
+          <span className="text-[11px] font-semibold">{primary.shortLabel}</span>
         </button>
         <a
           href={shop.phoneHref}

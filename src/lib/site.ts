@@ -6,4 +6,4 @@ export const SITE_URL =
 export const SITE_NAME = "COTGI Tattoo Shop Demos";
 
 export const SITE_DESCRIPTION =
-  "Co-branded turnkey tattoo studio platforms for COTGI local outreach — portfolio-first booking with consultations, deposits, and private station rentals.";
+  "Official tattoo shop websites for Google and Maps — keep Square, Booksy, or theCut. COTGI builds the storefront, keeps it live, and you never log in.";

@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { Star, Sparkles, DoorOpen, ShieldCheck } from "lucide-react";
 import { useBooking } from "@/components/booking/booking-context";
 import { useTenant } from "@/components/tenant/tenant-context";
+import { bookViaLabel } from "@/lib/booking-providers";
 
 const BADGE_ICONS: Record<string, ReactNode> = {
   "Consultations First": <Sparkles className="size-4 text-brass" />,
@@ -13,8 +14,10 @@ const BADGE_ICONS: Record<string, ReactNode> = {
 };
 
 export function Hero() {
-  const { shop, features } = useTenant();
+  const tenant = useTenant();
+  const { shop, features } = tenant;
   const { openBooking } = useBooking();
+  const primaryCta = bookViaLabel(tenant);
 
   return (
     <section
@@ -45,7 +48,7 @@ export function Hero() {
 
           <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-brass/40 bg-charcoal/70 px-4 py-2 text-xs font-medium uppercase tracking-[0.18em] text-offwhite backdrop-blur">
             <Sparkles className="size-3.5 text-brass" />
-            Portfolio-first · Deposit booking · Private suites
+            Official website · Keep Square · Never log in
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -54,19 +57,19 @@ export function Hero() {
               onClick={() => openBooking()}
               className="rounded-full bg-brass px-6 py-3 font-medium text-white shadow-sm transition hover:bg-amber"
             >
-              Book a Consultation
+              {primaryCta}
             </button>
             <a
-              href="#gallery"
+              href="#services"
               className="rounded-full border border-white/25 px-6 py-3 font-medium text-offwhite transition hover:border-brass hover:text-brass"
             >
-              View Portfolio
+              View Services
             </a>
             <a
-              href="#team"
+              href="#gallery"
               className="text-sm text-offwhite/55 underline-offset-4 transition hover:text-brass hover:underline"
             >
-              Meet the Artists
+              Explore the Shop
             </a>
             {features.rentals ? (
               <a
@@ -77,6 +80,9 @@ export function Hero() {
               </a>
             ) : null}
           </div>
+          <p className="mt-3 text-xs text-offwhite/50">
+            Seamlessly integrates with your existing booking software.
+          </p>
 
           <div className="mt-10 flex flex-wrap gap-3">
             {shop.badges.map((label) => (

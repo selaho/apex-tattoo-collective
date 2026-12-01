@@ -105,7 +105,7 @@ export function Team() {
                     onClick={() => openBooking({ barber })}
                     className="w-full rounded-full bg-brass py-2.5 text-sm font-medium text-white transition hover:bg-amber"
                   >
-                    Book with {barber.name.split(" ")[0]}
+                    Book via Square
                   </button>
                 </div>
               </article>
