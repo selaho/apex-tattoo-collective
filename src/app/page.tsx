@@ -1,9 +1,17 @@
-import Link from "next/link";
 import { getDemoTenants } from "@/tenants";
 import { GateSignOut } from "@/components/gate-sign-out";
+import { DemoHubSearch } from "@/components/demo-hub-search";
 
 export default function DemoHub() {
-  const demos = getDemoTenants();
+  const demos = getDemoTenants().map((tenant) => ({
+    id: tenant.id,
+    shortName: tenant.shop.shortName,
+    name: tenant.shop.name,
+    locationLabel: tenant.shop.locationLabel,
+    tagline: tenant.shop.tagline,
+    address: tenant.shop.address,
+    heroImage: tenant.shop.heroImage,
+  }));
 
   return (
     <main className="min-h-svh bg-charcoal text-offwhite">
@@ -25,48 +33,14 @@ export default function DemoHub() {
           Tattoo demos with shareable URLs
         </h1>
         <p className="mt-4 max-w-2xl text-offwhite/65">
-          Portfolio-first booking with consultations, deposits, reference
-          uploads, and private station rentals — ready to pitch high-end shops.
+          Portfolio-first booking with consultations, deposits, reference uploads, and private station rentals — ready to pitch high-end shops.
         </p>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2">
-          {demos.map((tenant) => (
-            <Link
-              key={tenant.id}
-              href={`/demo/${tenant.id}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group overflow-hidden rounded-2xl border border-white/10 bg-surface transition hover:border-brass/50"
-            >
-              <div
-                className="h-40 bg-cover bg-center"
-                style={{
-                  backgroundImage: `url(${tenant.shop.heroImage})`,
-                }}
-              />
-              <div className="p-5">
-                <p className="text-[10px] uppercase tracking-[0.25em] text-brass">
-                  {tenant.shop.locationLabel}
-                </p>
-                <h2 className="mt-1 font-display text-3xl uppercase tracking-wide text-offwhite group-hover:text-brass">
-                  {tenant.shop.shortName}
-                </h2>
-                <p className="mt-2 text-sm text-offwhite/55">
-                  {tenant.shop.tagline}
-                </p>
-                <p className="mt-1 text-xs text-offwhite/40">
-                  {tenant.shop.address}
-                </p>
-                <p className="mt-4 flex items-center justify-between gap-3 text-xs text-offwhite/40">
-                  <span>/demo/{tenant.id}</span>
-                  <span className="text-brass group-hover:underline">
-                    Open demo ↗
-                  </span>
-                </p>
-              </div>
-            </Link>
-          ))}
-        </div>
+        <DemoHubSearch
+          demos={demos}
+          gridClassName="mt-6 grid gap-5 sm:grid-cols-2"
+          titleClassName="mt-1 font-display text-3xl uppercase tracking-wide text-offwhite group-hover:text-brass"
+        />
 
         <p className="mt-10 text-sm text-offwhite/45">
           Co-branded with{" "}
@@ -77,7 +51,7 @@ export default function DemoHub() {
             rel="noreferrer"
           >
             COTGI
-          </a>{" "}
+          </a> 
           · Check. Fix. Grow.
         </p>
       </div>
