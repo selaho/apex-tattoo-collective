@@ -53,11 +53,7 @@ export function Footer() {
           rel="noreferrer"
           className="rounded-xl border border-brass/25 bg-brass/5 px-4 py-3 transition hover:border-brass/50"
         >
-          <p className="text-[10px] uppercase tracking-[0.25em] text-brass">
-            Co-branded with
-          </p>
-          <p className="mt-1 font-medium text-white">{partner.name}</p>
-          <p className="text-xs text-white/55">{partner.tagline}</p>
+          <p className="font-medium text-white">{partner.name}</p>
           <p className="mt-1 text-xs text-brass/90">
             {partner.url.replace("https://", "")}
           </p>
