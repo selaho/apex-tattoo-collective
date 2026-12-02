@@ -20,10 +20,10 @@ export function Header() {
       { href: "#gallery", label: "Portfolio" },
       { href: "#services", label: "Services" },
       { href: "#team", label: "Artists" },
-      ...(features.rentals
-        ? [{ href: "#rent-a-chair", label: "Stations" }]
-        : []),
       { href: "#reviews", label: "Reviews" },
+      ...(features.rentals
+        ? [{ href: "#rent-a-chair", label: "Station rentals (Phase 2)" }]
+        : []),
       { href: "#contact", label: "Contact" },
     ];
   }, [features.rentals]);
@@ -66,14 +66,6 @@ export function Header() {
               {link.label}
             </a>
           ))}
-          {features.rentals ? (
-            <a
-              href="#rent-a-chair"
-              className="text-sm text-offwhite/55 transition hover:text-brass"
-            >
-              For Artists
-            </a>
-          ) : null}
           <button
             type="button"
             onClick={() => openBooking()}
@@ -106,15 +98,6 @@ export function Header() {
                 {link.label}
               </a>
             ))}
-            {features.rentals ? (
-              <a
-                href="#rent-a-chair"
-                onClick={() => setMenuOpen(false)}
-                className="rounded-lg px-2 py-2 text-sm text-offwhite/55 hover:bg-white/5 hover:text-brass"
-              >
-                For Artists · Rent a Station
-              </a>
-            ) : null}
             <button
               type="button"
               onClick={() => {

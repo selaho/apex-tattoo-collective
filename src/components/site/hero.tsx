@@ -15,7 +15,7 @@ const BADGE_ICONS: Record<string, ReactNode> = {
 
 export function Hero() {
   const tenant = useTenant();
-  const { shop, features } = tenant;
+  const { shop } = tenant;
   const { openBooking } = useBooking();
   const primaryCta = bookViaLabel(tenant);
 
@@ -71,14 +71,6 @@ export function Hero() {
             >
               Explore the Shop
             </a>
-            {features.rentals ? (
-              <a
-                href="#rent-a-chair"
-                className="text-sm text-offwhite/55 underline-offset-4 transition hover:text-brass hover:underline"
-              >
-                Rent a Station
-              </a>
-            ) : null}
           </div>
           <p className="mt-3 text-xs text-offwhite/50">
             Seamlessly integrates with your existing booking software.

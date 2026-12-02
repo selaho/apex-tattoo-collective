@@ -36,14 +36,15 @@ export function Rentals() {
         <div className="mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
             <p className="text-xs uppercase tracking-[0.3em] text-brass">
-              B2B · Independent / guest artists
+              Phase 2 · after the shop site is live
             </p>
             <h2 className="mt-2 font-display text-4xl uppercase tracking-wide text-offwhite sm:text-5xl">
               Rent a Private Station at Apex
             </h2>
             <p className="mt-3 text-offwhite/60">
-              Private suites with autoclave access, WiFi, and booking placement
-              on the collective site — Tier 4/5 residency ready for outreach demos.
+              Station residency is a Tier 4/5 add-on after the Google homepage is
+              live — not the first pitch. Deposit / Book Now still routes through
+              Square or their existing booker.
             </p>
             <p className="mt-2 text-xs text-offwhite/40">
               Sample rental benchmarks for the COTGI demo — not a live lease.
