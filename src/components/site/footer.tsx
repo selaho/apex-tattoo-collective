@@ -51,11 +51,11 @@ export function Footer() {
           href={partner.url}
           target="_blank"
           rel="noreferrer"
-          className="rounded-xl border border-brass/25 bg-brass/5 px-4 py-3 transition hover:border-brass/50"
+          className="rounded-xl border border-white/20 px-4 py-3 transition hover:border-white/40"
         >
           <p className="font-medium text-white">{partner.name}</p>
-          <p className="mt-1 text-xs text-brass/90">
-            {partner.url.replace("https://", "")}
+          <p className="mt-1 text-xs text-white/70">
+            {partner.url.replace(/^https?:\/\//, "")}
           </p>
         </a>
       </div>

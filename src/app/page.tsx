@@ -42,18 +42,15 @@ export default function DemoHub() {
           titleClassName="mt-1 font-display text-3xl uppercase tracking-wide text-offwhite group-hover:text-brass"
         />
 
-        <p className="mt-10 text-sm text-offwhite/45">
-          Co-branded with{" "}
-          <a
-            href="https://www.cotgi.com/"
-            className="text-brass hover:underline"
-            target="_blank"
-            rel="noreferrer"
-          >
-            COTGI
-          </a>{" "}
-          · Check. Fix. Grow.
-        </p>
+        <a
+          href="https://www.cotgi.com/"
+          target="_blank"
+          rel="noreferrer"
+          className="mt-10 inline-block rounded-xl border border-white/20 px-4 py-3 transition hover:border-white/40"
+        >
+          <p className="font-medium text-offwhite">COTGI</p>
+          <p className="mt-1 text-xs text-offwhite/70">www.cotgi.com/</p>
+        </a>
       </div>
     </main>
   );

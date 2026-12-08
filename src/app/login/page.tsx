@@ -41,7 +41,7 @@ function LoginForm() {
     <main className="flex min-h-svh items-center justify-center bg-[#0f1216] px-4 py-12 text-[#e8eaed]">
       <div className="w-full max-w-sm rounded-2xl border border-white/10 bg-[#171a1f] p-7 shadow-2xl shadow-black/40">
         <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-amber-500/90">
-          COTGI · Check. Fix. Grow.
+          COTGI
         </p>
         <h1 className="mt-3 text-xl font-semibold tracking-tight">GateKeeper</h1>
         <p className="mt-1 text-sm text-white/55">

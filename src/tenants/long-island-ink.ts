@@ -37,7 +37,7 @@ export const longIslandInkTenant: TenantBrand = {
     instagram: "@LONGISLANDINK",
     locationLabel: "Inman Park · Euclid Ave",
     heroImage: HERO,
-    heroEyebrow: "1118 Euclid · Co-branded with COTGI",
+    heroEyebrow: "1118 Euclid",
     badges: ["All Piercings $50", "Walk-ins Welcome", "5-Star Rated"],
   },
   theme: {
@@ -51,7 +51,7 @@ export const longIslandInkTenant: TenantBrand = {
   features: { braiding: false, rentals: true },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "Long Island Ink × COTGI — portfolio-first booking, $50 piercing menu, deposit sessions, and station rentals ready for the Euclid Ave shop.",
@@ -434,5 +434,5 @@ export const longIslandInkTenant: TenantBrand = {
       "Long Island Ink at 1118 Euclid Ave NE — custom tattoos, consultations with deposit booking, and all piercings from $30–$50. Inman Park, Atlanta.",
   },
   footerNote:
-    "Co-branded COTGI demo for Long Island Ink — portfolio, piercing menu, deposit booking, and station rentals using the shop’s real Euclid Ave media.",
+    "COTGI demo for Long Island Ink — portfolio, piercing menu, deposit booking, and station rentals using the shop’s real Euclid Ave media.",
 };

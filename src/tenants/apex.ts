@@ -53,7 +53,7 @@ export const apexTenant: TenantBrand = {
   features: { braiding: false, rentals: true },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "Reference tattoo studio prototype for COTGI — portfolio-first booking with deposits and private station rentals ready to brand for any shop lead.",
