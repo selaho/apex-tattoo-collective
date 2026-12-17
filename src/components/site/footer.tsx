@@ -54,9 +54,6 @@ export function Footer() {
           className="rounded-xl border border-white/20 px-4 py-3 transition hover:border-white/40"
         >
           <p className="font-medium text-white">{partner.name}</p>
-          <p className="mt-1 text-xs text-white/70">
-            {partner.url.replace(/^https?:\/\//, "")}
-          </p>
         </a>
       </div>
       <p className="mx-auto mt-8 max-w-6xl px-4 text-xs text-white/40 sm:px-6">

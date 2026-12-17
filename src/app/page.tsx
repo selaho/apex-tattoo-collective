@@ -49,7 +49,6 @@ export default function DemoHub() {
           className="mt-10 inline-block rounded-xl border border-white/20 px-4 py-3 transition hover:border-white/40"
         >
           <p className="font-medium text-offwhite">COTGI</p>
-          <p className="mt-1 text-xs text-offwhite/70">www.cotgi.com/</p>
         </a>
       </div>
     </main>
