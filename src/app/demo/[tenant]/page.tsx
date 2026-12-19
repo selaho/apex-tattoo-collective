@@ -57,13 +57,6 @@ export default async function DemoShopPage({ params }: Props) {
 
   return (
     <TenantProvider tenant={tenant}>
-      <div className="border-b border-white/10 bg-black/40 px-4 py-2 text-center text-xs leading-relaxed text-white/60">
-        <a href="/" className="text-brass hover:underline">
-          All shops
-        </a>
-        <span className="mx-2 text-white/30">·</span>
-        <span className="text-white/75">{tenant.shop.name}</span>
-      </div>
       <SiteShell />
     </TenantProvider>
   );
